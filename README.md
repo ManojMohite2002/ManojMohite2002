@@ -1,134 +1,47 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F1B2D,50:2F7FD6,100:14B8A6&text=Manoj%20Mohite&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=NetSuite%20Developer%20%7C%20Integration%20Engineer%20%7C%20AI%20%2B%20ERP&descSize=20&descAlignY=60" width="100%" alt="Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F1B2D,50:2F7FD6,100:14B8A6&text=Manoj%20Mohite&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=NetSuite%20Developer%20%7C%20Integration%20Engineer%20%7C%20AI%20%2B%20ERP&descSize=20&descAlignY=60" width="100%" alt="Manoj Mohite · NetSuite Developer · Integration Engineer · AI + ERP"/>
 
-<a href="https://github.com/ManojMohite2002/NetSuite-Learning">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=2F7FD6&center=true&vCenter=true&width=720&lines=SuiteScript+2.1+%7C+RESTlets+%7C+Map%2FReduce+%7C+SDF;Integrations+that+survive+production;Connecting+AI+(Claude+%2B+MCP)+to+NetSuite;28+weeks+of+learning+in+public.+Still+going." alt="Typing SVG" />
-</a>
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maheshmohite6520/)
-[![Learning Repo](https://img.shields.io/badge/Repo-NetSuite--Learning-181717?style=for-the-badge&logo=github)](https://github.com/ManojMohite2002/NetSuite-Learning)
-![Followers](https://img.shields.io/github/followers/ManojMohite2002?style=for-the-badge&logo=github&color=2F7FD6)
-![Views](https://komarev.com/ghpvc/?username=ManojMohite2002&label=Profile%20Views&color=14B8A6&style=for-the-badge)
+**[NetSuite engineering notes](https://github.com/ManojMohite2002/NetSuite-Learning)** &nbsp; · &nbsp; **[AI series](https://github.com/ManojMohite2002/NetSuite-Learning/tree/main/NetSuite%20AI%20Features)** &nbsp; · &nbsp; **[LinkedIn](https://www.linkedin.com/in/maheshmohite6520/)**
 
 </div>
 
----
+## Hi, I’m Manoj 👋
 
-## 👋 About me
+I build **NetSuite integrations and automation** with SuiteScript 2.1. My work spans fixed assets, approval workflows, and connections between NetSuite, Slack, and HR systems.
 
-I build **NetSuite customizations, integrations and automation** that stay maintainable after go-live. 1+ year of hands-on work across SuiteScript 2.1, RESTlets, Suitelets, Map/Reduce, Fixed Asset Management and third-party integrations, plus a public weekly learning series.
+*If a request times out, did the transaction go through?* That question shapes how I design retries, what I log, and how someone can trace a record after go-live.
 
-> *"Good systems reduce chaos. Great engineering reduces friction."*
+## [NetSuite field notes ↗](https://github.com/ManojMohite2002/NetSuite-Learning)
 
-| 🔭 Now | 🌱 Learning | 💬 Ask me about |
-|---|---|---|
-| NetSuite AI features and Claude + MCP integration | SuiteCloud Developer certification path, architecture patterns | SuiteScript, integrations, SDF, Saved Search performance |
+I write a weekly series about how business processes work in NetSuite and how to extend them with code. Here are three ways into the collection.
 
----
+| Start with a question | Follow the notes |
+| :--- | :--- |
+| **How does a transaction move through the business?** | [Procure to pay](https://github.com/ManojMohite2002/NetSuite-Learning/tree/main/Week-12%20Procure%20to%20Pay) · [Order to cash](https://github.com/ManojMohite2002/NetSuite-Learning/tree/main/Week-14%20Order%20to%20Cash%20Flow) |
+| **Why is this report slow?** | [Saved search design and performance](https://github.com/ManojMohite2002/NetSuite-Learning/tree/main/Week-28%20Advance%20Saved%20Search) |
+| **How can Claude connect to NetSuite?** | [Model Context Protocol](https://github.com/ManojMohite2002/NetSuite-Learning/tree/main/NetSuite%20AI%20Features/Week%2030%20NetSuite-Claude%20AI%20Integration%20%28MCP%29) · [REST web services](https://github.com/ManojMohite2002/NetSuite-Learning/tree/main/NetSuite%20AI%20Features/Week%2031%20Claude%20AI%20Integration%20through%20REST%20WEB%20Services) |
 
-## 🆕 Latest from the series
+### Exploring AI in NetSuite
 
-| 📅 | 📘 Topic | 🔗 |
-|---|---|---|
-| **Week 29** | New AI Features in NetSuite: from Text Enhance to the Autonomous Suite | [Read](https://github.com/ManojMohite2002/NetSuite-Learning) |
-| **Week 30** | Connecting Claude AI to NetSuite | [Read](https://github.com/ManojMohite2002/NetSuite-Learning) |
-| **Coming** | Field Note #01: Connecting Claude AI to NetSuite | 🚧 |
+I’m looking at where AI fits into three different workflows, from writing a script to editing a field on a record.
 
----
-
-## 🛠️ Tech stack
-
-<div align="center">
-
-![SuiteScript](https://img.shields.io/badge/SuiteScript-2.1-2F7FD6?style=flat-square&logo=oracle&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
-![SDF](https://img.shields.io/badge/SuiteCloud-SDF-14B8A6?style=flat-square)
-![REST](https://img.shields.io/badge/REST-APIs-8B5CF6?style=flat-square)
-![OAuth](https://img.shields.io/badge/OAuth-2.0-F59E0B?style=flat-square)
-![Slack](https://img.shields.io/badge/Slack-API-4A154B?style=flat-square&logo=slack&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-MCP-D97757?style=flat-square)
-
-</div>
+- **For SuiteScript developers** — [Calling a language model from SuiteScript with `N/llm`](https://github.com/ManojMohite2002/NetSuite-Learning/tree/main/NetSuite%20AI%20Features/Week%2032%20NEetSuite%20LLM%20Module)
+- **For business users** — [Working with Prompt Studio and Text Enhance](https://github.com/ManojMohite2002/NetSuite-Learning/tree/main/NetSuite%20AI%20Features/Week%2034%20-%20Prompt%20Studio%20%26%20Text%20Enhance)
+- **For the development team** — [Setting up SuiteCloud Developer Assistant](https://github.com/ManojMohite2002/NetSuite-Learning/tree/main/NetSuite%20AI%20Features/Week%2035%20-%20%20Suite%20Cloud%20Developer%20Assistant)
 
 <details>
-<summary><b>⚙️ NetSuite capabilities (click to expand)</b></summary>
+<summary><strong>My NetSuite toolkit</strong></summary>
 
-| Area | What I work with |
-|---|---|
-| **Scripting** | User Event, Client, Scheduled, Map/Reduce, Workflow Action, Suitelet, RESTlet |
-| **Customization** | Custom records, Saved Searches, workflows, PDF and email automation |
-| **Integrations** | REST APIs, OAuth 2.0, Slack, HR systems, JSON/XML processing, Postman testing |
-| **Finance** | Fixed Asset Management, approval flows, statements and reporting |
-| **Tooling** | SDF projects, VS Code, multi-environment deployment |
+| Area | Tools and techniques |
+| :--- | :--- |
+| Scripting | SuiteScript 2.1, User Events, Client Scripts, Suitelets, Map/Reduce, scheduled scripts |
+| Integration | RESTlets, REST APIs, OAuth 2.0, JSON, XML, Postman |
+| Finance and reporting | Fixed Asset Management, saved searches, SQL, PDF and email automation |
+| Delivery | SuiteCloud Development Framework (SDF), VS Code, environment-specific configuration, script governance and logging |
 
 </details>
 
 ---
 
-## 🏗️ How I build
-
-```mermaid
-flowchart LR
-    A["📥 Requirement"] --> B["🧩 Design<br/>modules + config"]
-    B --> C["⚙️ Build<br/>SuiteScript 2.1"]
-    C --> D["🛡️ Governance<br/>+ error handling"]
-    D --> E["🚀 Deploy<br/>SDF"]
-    E --> F["📈 Monitor<br/>and improve"]
-    classDef n fill:#EAF2FC,stroke:#2F7FD6,stroke-width:2px,color:#0F1B2D;
-    class A,B,C,D,E,F n;
-```
-
-✅ Modular, service-based structure &nbsp;•&nbsp; ✅ Governance-aware scripts &nbsp;•&nbsp; ✅ Clean logging and error handling &nbsp;•&nbsp; ✅ Config-driven behaviour &nbsp;•&nbsp; ✅ Scalable integration design
-
----
-
-## 📚 Learning in public
-
-<div align="center">
-
-![Weeks](https://img.shields.io/badge/Weeks-29-2F7FD6?style=for-the-badge)
-![Cadence](https://img.shields.io/badge/Cadence-Every%20Sunday-14B8A6?style=for-the-badge)
-![Tracks](https://img.shields.io/badge/Tracks-Architecture%20%2B%20AI-8B5CF6?style=for-the-badge)
-
-</div>
-
-Every Sunday I document one NetSuite concept with notes, diagrams and code, from ERP fundamentals to Map/Reduce, tax architecture, Saved Search performance and now AI integration. I also publish short **Field Notes** from real work: what I built, what broke, what I learned.
-
-👉 **[Browse the NetSuite-Learning repo](https://github.com/ManojMohite2002/NetSuite-Learning)**
-
----
-
-## 📊 GitHub stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ManojMohite2002&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ManojMohite2002&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img height="170" src="https://streak-stats.demolab.com/?user=ManojMohite2002&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🤝 Let's connect
-
-I'm happy to talk NetSuite, integrations and AI in ERP. If you're building something similar, or want a topic covered in the series, reach out.
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Message%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maheshmohite6520/)
-[![Repo](https://img.shields.io/badge/Follow-NetSuite--Learning-181717?style=for-the-badge&logo=github)](https://github.com/ManojMohite2002/NetSuite-Learning)
-
-<sub>😄 *I enjoy automating repetitive business work because humans looked at a daily manual process and said "this is fine, let's do it forever."*</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:14B8A6,50:2F7FD6,100:0F1B2D&section=footer" width="100%" alt="Footer"/>
-
-</div>
+**What’s one NetSuite task you still do by hand?** [Tell me on LinkedIn](https://www.linkedin.com/in/maheshmohite6520/). It might become the next field note.
