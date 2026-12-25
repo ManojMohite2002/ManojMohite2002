@@ -87,7 +87,7 @@ Both requests could pass the lookup. I’d enforce uniqueness when saving the or
 
 ### What’s one NetSuite task you still do by hand?
 
-[Tell me on LinkedIn](https://www.linkedin.com/in/maheshmohite6520/) · [Browse the series](https://github.com/ManojMohite2002/NetSuite-Learning)
+[Tell me on LinkedIn](https://www.linkedin.com/in/manojmohite2002/) · [Browse the series](https://github.com/ManojMohite2002/NetSuite-Learning)
 
 </div>
 
