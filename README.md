@@ -15,9 +15,19 @@ I’m **Mahesh**, a NetSuite developer based in Maharashtra, India. I build inte
 | **Employee data sync** | How do you process a day’s worth of HR updates within NetSuite’s usage limits? | [Map/Reduce case study](https://manojmohite2002.github.io/mahesh-portfolio/#/projects/0) |
 | **NetSuite to Slack** | How can a record change trigger a Slack notification? | [RESTlet prototype](https://manojmohite2002.github.io/mahesh-portfolio/#/projects/1) |
 | **SuiteScript batch planner** | How many records can a script process if it reserves units for logging? | [Try the calculator](https://manojmohite2002.github.io/mahesh-portfolio/#/lab) |
-| **Travel Advisor** | How do you keep nearby results and a map in sync? | [Case study](https://manojmohite2002.github.io/mahesh-portfolio/#/projects/2) · [Code](https://github.com/ManojMohite2002/travel_advisor) |
+| **Travel Advisor** | How do you keep nearby results and a map in sync? | [Case study](https://manojmohite2002.github.io/mahesh-portfolio/#/projects/2) |
 
 [Portfolio source](https://github.com/ManojMohite2002/mahesh-portfolio) · [All six case studies](https://manojmohite2002.github.io/mahesh-portfolio/#/projects)
+
+## Explore the code
+
+Follow one business question across three public repositories.
+
+| Question | Example |
+| --- | --- |
+| What happens when an order is paid in installments? | [Reconcile orders and receipts in SQL](https://github.com/ManojMohite2002/SQL-Learning/tree/main/business-scenarios/reconciliation) |
+| Who can create an employee record? | [Compare reader and manager permissions in Spring](https://github.com/ManojMohite2002/Spring-Framework-Learning/blob/main/projects/employee-api/src/test/java/dev/manoj/staff/StaffTest.java) |
+| Which quantities should a form accept? | [Test the edge cases in Java](https://github.com/ManojMohite2002/Java-Learning/blob/main/modules/20-testing/BoundaryTest.java) |
 
 ## What I’m learning
 
