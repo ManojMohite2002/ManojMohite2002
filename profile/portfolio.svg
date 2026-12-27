@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 288" width="1080" height="288" role="img" aria-label="Mahesh Mohite, NetSuite Developer">
+<defs>
+  <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#fff6eb"/><stop offset="1" stop-color="#f1d6b9"/></linearGradient>
+  <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#99481f" opacity=".24"/></pattern>
+  <g id="layer" stroke="#71381f" stroke-linejoin="round" stroke-width="2.5">
+    <path d="M-115 0 0 57 115 0v16L0 73l-115-57Z" fill="#bd7143"/>
+    <path d="M0 57 115 0v16L0 73Z" fill="#844222"/>
+    <path d="M-115 0 0-57 115 0 0 57Z" fill="currentColor"/>
+  </g>
+</defs>
+<rect width="1080" height="288" rx="24" fill="url(#paper)"/>
+<rect x="640" y="16" width="420" height="256" fill="url(#grid)"/>
+<g transform="translate(849 93)">
+  <use href="#layer" y="91" color="#d58a55"/><use href="#layer" y="46" color="#eda969"/><use href="#layer" color="#fff8ec"/>
+  <path d="M-28-11-49 0l21 11M28-11 49 0 28 11M10-18-10 18" fill="none" stroke="#8d411d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M116 10h46v50m-278-4h-48v48" fill="none" stroke="#99481f" stroke-width="3"/>
+  <g fill="#99481f"><circle cx="162" cy="60" r="7"/><circle cx="-164" cy="104" r="7"/></g>
+</g>
+<g font-family="Arial,sans-serif" fill="#36231b">
+<text x="56" y="64" font-size="17" letter-spacing="4" font-weight="bold" fill="#93441f">NETSUITE DEVELOPER</text>
+<text x="51" y="157" font-size="82" font-family="Georgia,serif">Mahesh <tspan font-style="italic" fill="#99481f">Mohite</tspan></text>
+<path d="M56 188h62" stroke="#99481f" stroke-width="3"/>
+<text x="56" y="234" font-size="25">SuiteScript 2.1  ·  ERP integrations  ·  AI</text>
+</g></svg>
