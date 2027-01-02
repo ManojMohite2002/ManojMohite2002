@@ -2,7 +2,7 @@
 
 <div align="center">
 
-**[Portfolio](https://manojmohite2002.github.io/mahesh-portfolio/)** &nbsp; · &nbsp; [Case studies](https://manojmohite2002.github.io/mahesh-portfolio/#/projects) &nbsp; · &nbsp; [NetSuite & AI Lab](https://manojmohite2002.github.io/mahesh-portfolio/#/lab) &nbsp; · &nbsp; [Journal](https://manojmohite2002.github.io/mahesh-portfolio/#/journal) &nbsp; · &nbsp; [Résumé](https://manojmohite2002.github.io/mahesh-portfolio/#/resume)
+<!-- **[Portfolio](https://manojmohite2002.github.io/mahesh-portfolio/)** &nbsp; · &nbsp; [Case studies](https://manojmohite2002.github.io/mahesh-portfolio/#/projects) &nbsp; · &nbsp; [NetSuite & AI Lab](https://manojmohite2002.github.io/mahesh-portfolio/#/lab) &nbsp; · &nbsp; [Journal](https://manojmohite2002.github.io/mahesh-portfolio/#/journal) &nbsp; · &nbsp; [Résumé](https://manojmohite2002.github.io/mahesh-portfolio/#/resume) -->
 
 </div>
 
